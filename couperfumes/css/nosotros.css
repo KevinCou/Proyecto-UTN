@@ -1,0 +1,25 @@
+.container_nosotros {
+    padding: 20px;
+}
+.carousel-item {
+    position: relative;
+    text-align: center;
+    color: #fff;
+}
+.carousel-item   h2 {   
+    position: absolute;
+    top: -1200%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+}
+.carousel-item    p {
+    padding: 10px;
+    position: absolute;
+    top: -900%;
+    left: 30%;
+    text-align: left;
+    transform: translate(-50%, -50%);
+    font-size: 1.25rem;
+
+}

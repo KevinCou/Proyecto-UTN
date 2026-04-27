@@ -1,0 +1,22 @@
+.container_marcas_destacadas
+{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    color : #cdc1d8;
+}   
+.container_cards
+{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.card
+{
+    width: 18rem;
+    background: #0f0e0e;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.5);
+}

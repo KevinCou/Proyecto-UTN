@@ -1,0 +1,62 @@
+
+.container_contacto {
+    position: relative;
+    display: grid;
+    justify-content: center;
+    min-height: 20dvh;
+    padding: 10px 50%;
+}
+.box_contacto {
+    background: #d8d1d8c5;
+    display: grid;
+    gap: 28px;
+    border-radius: 16px;
+    padding: 24px;
+    padding-top: 10px;
+    width:min(100%, 540px);
+}
+.contact_title {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.contact_form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 20px;
+    row-gap: 24px;
+}
+.span-all {
+    grid-column: 1 / -1;
+}
+.form_group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+}
+.contact_form label {
+    font-size: 14px;
+    color: #080808;
+}
+.form_group :is(input, textarea) {
+    padding: 14px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: 0;
+    background: #d8d1d8c5;
+    border: 1px solid #080808;
+}
+.form_group textarea {
+    resize: none;
+    min-height: 100px;
+}
+.submit-btn {
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    border: 0;
+    background: #d8d1d8c5;
+    color: #080808;
+    cursor: pointer;
+}
