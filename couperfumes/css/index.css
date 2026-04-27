@@ -170,6 +170,10 @@ main{
 }
 
 /* inicio de FOOTER*/
+footer{
+    margin-top: auto;
+}
+
 .container_footer{
     background: #d1cec0;
     padding: 2rem;
